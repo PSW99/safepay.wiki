@@ -1,8 +1,6 @@
 # Troubleshooting 001 — 통합 테스트 전체 실패
 
-> 발생일: 2026-03-03
-> 브랜치: `feat/account`
-> 관련 파일: `IntegrationTestBase.java`, `AuthControllerTest.java`
+- 관련 파일: `IntegrationTestBase.java`, `AuthControllerTest.java`
 
 ---
 
