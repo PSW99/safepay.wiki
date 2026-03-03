@@ -1,5 +1,3 @@
-# Troubleshooting 001 — 통합 테스트 전체 실패
-
 - 관련 파일: `IntegrationTestBase.java`, `AuthControllerTest.java`
 
 ---
